@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""
-WordPress Login Checker - 100% DƏQİQ
-HƏQİQİ DASHBOARD GİRİŞİ YOXLANILIR
-"""
+
 
 import requests
 import re
